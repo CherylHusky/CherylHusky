@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hey all, I'm CherylHusky 🧠
 
-<!--
-**CherylHusky/CherylHusky** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineer · Building things on the web
 
-Here are some ideas to get you started:
+### Who am I
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Learning Danish and Lithuanian
+- 📍 Based in Frankfurt Germany
+- 🔭 Currently building a browser extension
+
+### Currently
+
+- 📚 Learning Rust and Java
+- 🔨 Building a self-hosted dashboard
+- 🧪 Exploring Python
+
+### Spoken languages
+
+- Learning Latvian & Vietnamese
+
+### When I'm not coding
+
+- Into reading
+- Always up for a good book recommendation
